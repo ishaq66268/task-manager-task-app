@@ -1,0 +1,3 @@
+- [x] Switch main layout in Layout.jsx from flex to CSS Grid
+- [x] Add dark mode toggle in sidebar
+- [x] Enhance animations with stagger effects in global.css and Dashboard.jsx
